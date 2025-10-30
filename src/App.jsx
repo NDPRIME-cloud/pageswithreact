@@ -1,38 +1,43 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
 import { FaBars } from "react-icons/fa";
+import Button from './components/button/button';
 
 function App() {
-  const [count, setCount] = useState(0);
-  console.log("test we")
+  const [count, setCount] = useState(1);
+  const [toggle, setToggle] = useState(false);
+
+
+  useEffect(() => {
+  
+
+  }, []) 
+  
+
 
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React <FaBars /> </h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-                <button onClick={() => setCount((count) => count - 1)}>
-          count
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
+     <form>
+      <label htmlFor="Firstname">FirstName</label>
+      <input type="text" id='Firstname' placeholder='Firstname' />
+
+
+      <label htmlFor="lastname">LastName</label>
+      <input type="text" name="" id="lastname"  placeholder='LastName'/>
+
+      <label htmlFor="age">Age:</label>
+      <input type="number" name="" id="age" placeholder='12' />
+
+      <Button text={"Submit"} isSubmitBtn={true}/> 
+      <Button text={"Reset"} />
+
+      <button className='submitBtn'> submit </button>
+      <button className='submitBtn'> submit </button>
+      <button className='resetBtn'> submit </button>
+
+     </form>
     </>
   )
 }

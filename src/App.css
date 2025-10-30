@@ -40,3 +40,31 @@
 .read-the-docs {
   color: #888;
 }
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+input {
+  margin-bottom: 8px;
+  padding: 8px 16px;
+  border-radius: 4px;
+}
+
+.submitBtn {
+  background-color: aquamarine;
+  color: #000;
+}
+
+
+.resetBtn {
+  background-color: red;
+  color: #fff;
+}
+.red{
+  color: red;
+  background-color: blue;
+}
